@@ -10,7 +10,7 @@
 {"id":10,"name":"NaturalJuices Organic Certified Love Mangosteen Ultra","price":28.49,"out":false,"packs":[["Single Product",28.49],["Pack of 2 Bottles",48.6],["Pack of 3 Bottles",68.82],["Pack of 4 Bottles",86.4]],"img":"https://ik.imagekit.io/v7zgksnziz/mangosteen-lifestyle.jpg"},
 {"id":11,"name":"NaturalJuices Organic Certified Pure LoveTart Cherry Juice Concentrate","price":18.99,"out":false,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/tart-cherry-lifestyle.jpg"},
 {"id":12,"name":"NaturalJuices Organic Certified Love Acai Ultra - Pure Acai Berry Juice","price":24.99,"out":true,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/acai-lifestyle.jpg"},
-{"id":13,"name":"Flexwize Pharmaceutical Grade Liquid Glucosamine Complex for Cats & Dogs","price":16.14,"out":false,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/images-jpg-batch1/images/products/17200900010.jpg"},
+{"id":13,"name":"Flexwize Pharmaceutical Grade Liquid Glucosamine Complex for Cats & Dogs","price":16.14,"out":true,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/images-jpg-batch1/images/products/17200900010.jpg"},
 {"id":14,"name":"NaturalJuices Love Goji Ultra - 100% Organic Goji Berry Juice","price":24.29,"out":false,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/images-jpg-batch1/images/products/17367865730.jpg"},
 {"id":15,"name":"Blooming Blends Energy Herbal Tincture","price":25.99,"out":false,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/images-jpg-batch1/images/products/17627725720.jpg"},
 {"id":16,"name":"Blooming Blends MenoCalm Blend for Menopause Relief","price":25.99,"out":false,"packs":[],"img":"https://ik.imagekit.io/v7zgksnziz/images-jpg-batch1/images/products/17628814480.jpg"},
